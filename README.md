@@ -31,6 +31,6 @@ python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 DEEPSEEK_API_KEY=你的 DeepSeek API Key
-BASE_URL = "https://api.deepseek.com"   # 模型接口地址
-MODEL_NAME = "deepseek-flash"           # 模型名称（须支持 Function Calling）
-MAX_STEPS = 5                          # 单次任务最大决策轮数
+BASE_URL = "https://api.deepseek.com"   
+MODEL_NAME = "deepseek-flash"           
+MAX_STEPS = 5                         
