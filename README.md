@@ -33,4 +33,3 @@ pip install -r requirements.txt
 DEEPSEEK_API_KEY=你的 DeepSeek API Key
 BASE_URL = "https://api.deepseek.com"   
 MODEL_NAME = "deepseek-flash"           
-MAX_STEPS = 5                         
